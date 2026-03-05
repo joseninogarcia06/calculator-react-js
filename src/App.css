@@ -1,0 +1,41 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.body-container {
+  background-color: rgb(231, 231, 231);
+}
+
+#calculator-table {
+  display: block;
+  width: 600px;
+  margin:0 auto;
+}
+
+.calc-layer {
+  display: flex;
+}
+
+.calc-sub-layer {
+  padding: 50px;
+  margin: 20px;
+  background-color: #3d0aac;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 25px;
+  justify-content: center;
+}
+
+.calc-input input[type=text]{
+  margin: 20px;
+  width: 100%;
+  font-size: 50px;
+  text-align: right;
+}
+
+.calc-operators {
+  display: flex;
+}
